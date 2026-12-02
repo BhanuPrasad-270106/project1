@@ -1,0 +1,2 @@
+DevOps is a combination of practices,tools and tech that helps software developers and it operation teams work together.
+welcome to devops.
